@@ -1,0 +1,17 @@
+//The Prfetch in trpc doesnot really works in layout SO good use it in Page componenent
+and use useQuery in layouts
+
+
+
+//InterSection Observer
+
+Imagine you’re playing a game where you have to watch a door and shout when someone enters the room. Instead of checking the door constantly, you ask a friend to notify you when someone walks in. This way, you save effort and only react when necessary.
+
+This is exactly what IntersectionObserver does in web development!
+
+Instead of continuously checking if an element (like an image or a button) is visible on the screen, the IntersectionObserver automatically tells you when it appears or disappears from view. This is super useful for things like:
+
+Lazy loading images (only load images when they are about to be seen).
+Infinite scrolling (loading more content when you reach the bottom of the page).
+Triggering animations (start an animation when an element becomes visible).
+It helps improve performance by reducing unnecessary checks and making web pages load faster!
