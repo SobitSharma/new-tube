@@ -49,7 +49,7 @@ export const CommentForm = ({
     });
 
     const form = useForm<z.infer<typeof commentInsertSchema>>({
-        resolver: zodResolver(commentInsertSchema.omit({ userId: true })),
+        resolver: zodResolver(commentInsertSchema.omit({ userId: true }) as any),
         defaultValues: {
             parentId,
             videoId,
