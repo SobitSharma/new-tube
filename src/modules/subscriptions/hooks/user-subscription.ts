@@ -13,7 +13,6 @@ export const UseSubscription = ({
     isSubscribed,
     fromVideoId
 }:UseSubscriptionProps) => {
-    console.log("This is isSubsribed", isSubscribed)
     const clerk = useClerk();
     const utils = trpc.useUtils();
 
